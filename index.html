@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="給台灣上班族的客語 3 分鐘微學習。">
+  <title>好日客語｜每日 3 分鐘</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="好日客語首頁"><span class="brand-mark">ha</span><span>好日<span class="brand-accent">客語</span><small>HAKKA, A LITTLE EVERY DAY</small></span></a>
+      <div class="side-label">學習空間</div>
+      <nav class="side-nav" aria-label="主要導覽">
+        <button class="nav-link active" data-view="learn"><span class="nav-icon">◉</span>今日學習 <span class="nav-count" id="side-count">01</span></button>
+        <button class="nav-link" data-view="favorites"><span class="nav-icon">♡</span>我的收藏</button>
+        <button class="nav-link" data-view="activity"><span class="nav-icon">↗</span>活動交流</button>
+      </nav>
+      <div class="side-spacer"></div>
+      <div class="side-note"><span class="note-sun">☼</span><p>慢慢來，<br>每天一句就很好。</p><small>一點一滴，都是靠近</small></div>
+      <div class="profile"><div class="avatar">日</div><div><strong>每日學習者</strong><span>陪你練習客語</span></div><span class="profile-dots">•••</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="breadcrumb">學習空間 <span>/</span> <strong id="crumb-current">今日學習</strong></div><div class="top-meta"><span class="today-label" id="today-label"></span><div class="streak"><span>✳</span><b id="streak-count">0</b><span>天練習</span></div><button class="mobile-brand" aria-label="好日客語">ha<span>好日客語</span></button></div></header>
+
+      <section class="view-section active" id="view-learn" aria-labelledby="greeting-title">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="eyebrow-dot"></span>YOUR 3-MINUTE HAKKA MOMENT</div><h1 id="greeting-title">給今天的你，<span>一點客語時間。</span></h1><p class="welcome-sub">不用準備很多，每天一小句，就能慢慢走進客家話的日常。</p></div><div class="mascot" aria-hidden="true"><div class="mascot-spark">✳</div><div class="mascot-face"><span>•</span><span>•</span><i></i></div></div></div>
+        <div class="setting-strip"><div class="setting-item"><span class="setting-icon dial-icon">調</span><label for="dialect-select">今天想學的腔調</label><select id="dialect-select" aria-label="選擇客語腔調"></select><span class="select-chevron">⌄</span></div><div class="strip-divider"></div><div class="setting-item scene-item"><span class="setting-icon scene-icon">▤</span><label for="scene-select">練習情境</label><select id="scene-select" aria-label="選擇練習情境"><option value="all">全部情境</option></select><span class="select-chevron">⌄</span></div><div class="dialect-diff" id="dialect-note"></div></div>
+
+        <div class="section-heading"><div><div class="eyebrow muted">A LITTLE STEP, EVERY DAY</div><h2>今天的 3 分鐘練習</h2></div><span class="lesson-progress"><span id="lesson-number">01</span><i>/</i><span id="lesson-total">04</span></span></div>
+        <article class="lesson-card" id="lesson-card"><div class="lesson-top"><div class="lesson-tags"><span class="tag category-tag" id="lesson-category">職場日常</span><span class="tag duration-tag" id="lesson-duration">◷ 30 秒</span></div><button class="icon-button favorite-button" id="favorite-button" aria-label="收藏這句" title="收藏這句">♡</button></div><div class="lesson-content"><div class="lesson-index">PHRASE <span id="lesson-index">01</span></div><h3 id="lesson-title"></h3><p class="phrase-zh" id="lesson-zh"></p><div class="phrase-hakka"><span class="hakka-label">客語說法 <span id="dialect-inline"></span></span><p id="lesson-hakka"></p><small id="lesson-roman"></small></div><p class="pronunciation-notice" id="pronunciation-notice">示範句為試作內容，客語說法與標音尚待母語者校訂。</p><div class="lesson-tip"><span>✳</span><p id="lesson-tip"></p></div></div><div class="lesson-footer"><div class="player-controls"><button class="play-button" id="play-button"><span class="play-symbol">▶</span><span class="play-text">聽一句</span></button><button class="speed-button" id="speed-button">慢速 <span>OFF</span></button><button class="repeat-button" id="repeat-button" aria-pressed="false">重複 <span>OFF</span></button></div><span class="audio-note" id="audio-note">尚無校訂音檔</span></div><div class="lesson-bottom"><button class="text-button" id="prev-button">← 上一句</button><button class="complete-button" id="complete-button">✓ 完成練習</button><div class="card-dots" id="card-dots"></div><button class="text-button next-button" id="next-button">下一句 <span>→</span></button></div></article>
+
+        <section class="speak-panel"><div class="speak-copy"><div class="speak-icon">♫</div><div><h3>聽得懂，想練習開口嗎？</h3><p>先聽一次，再跟著自己的節奏說。錄音只留在你的裝置上。</p></div></div><div class="speak-actions"><button class="record-button" id="record-button"><span class="record-dot"></span><span id="record-label">開始跟讀錄音</span></button><span class="record-timer" id="record-timer"></span></div><div class="recording-result" id="recording-result" hidden><audio id="recording-audio" controls></audio><span>回聽自己的練習</span><button id="discard-recording" class="text-button">清除</button></div><div class="mic-disclaimer">需要授權麥克風；錄音不會上傳。瀏覽器不提供客語語音辨識，因此請自行回聽比對。</div></section>
+        <div class="below-grid"><section class="progress-card"><div class="mini-card-heading"><div><span class="eyebrow muted">YOUR LITTLE WINS</span><h3>本週練習</h3></div><span class="mini-icon">↗</span></div><div class="week-bars" id="week-bars"></div><div class="progress-summary"><strong id="weekly-total">0</strong><span>次練習</span><span class="progress-separator">·</span><span>累積的小小進步</span></div></section><section class="nudge-card"><div class="nudge-decoration">❝</div><span class="eyebrow muted">A GENTLE REMINDER</span><p>一句說得慢沒關係，<br><strong>願意開口，就是很棒的開始。</strong></p><span class="nudge-sign">給努力練習的你 ✳</span></section></div>
+      </section>
+
+      <section class="view-section" id="view-favorites"><div class="page-heading"><div class="eyebrow muted">SAVED FOR LATER</div><h1>我的收藏 <span>♡</span></h1><p>把喜歡的句子收起來，有空再複習。</p></div><div id="favorites-list" class="collection-grid"></div></section>
+
+      <section class="view-section" id="view-activity"><div class="page-heading"><div class="eyebrow muted">MEET HAKKA, TOGETHER</div><h1>活動與交流</h1><p>找一個適合你的地方，讓客語走進生活。</p></div><div class="filters"><label>地區<select id="area-filter"><option value="all">所有地區</option></select></label><label>主題<select id="topic-filter"><option value="all">所有主題</option></select></label></div><p class="demo-board-note">目前為介面示範資料，請先確認活動資訊再公告。</p><div id="activities-list" class="activity-list"></div></section>
+      <footer class="site-footer">好日客語 <span>·</span> 每天一句，輕鬆靠近 <span class="footer-draft">教材內容為試作示例</span></footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="手機導覽"><button class="active" data-view="learn"><span>◉</span>今日</button><button data-view="favorites"><span>♡</span>收藏</button><button data-view="activity"><span>↗</span>活動</button></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
