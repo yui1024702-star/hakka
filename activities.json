@@ -1,0 +1,35 @@
+[
+  {
+    "id": "demo-library",
+    "title": "客語共學小聚｜示範活動",
+    "organizer": "示範資料，非實際主辦單位",
+    "area": "新竹縣",
+    "topic": "共學交流",
+    "dateLabel": "日期待主辦單位更新",
+    "description": "這是看板的結構範例。上線前請換成已確認的公開活動資訊與報名連結。",
+    "url": null,
+    "demo": true
+  },
+  {
+    "id": "demo-culture",
+    "title": "地方文化走讀｜示範活動",
+    "organizer": "示範資料，非實際主辦單位",
+    "area": "苗栗縣",
+    "topic": "文化體驗",
+    "dateLabel": "日期待主辦單位更新",
+    "description": "可依地區與主題瀏覽交流資訊；請由管理者提供正確日期、費用與主辦方來源。",
+    "url": null,
+    "demo": true
+  },
+  {
+    "id": "demo-online",
+    "title": "線上客語聊天時段｜示範活動",
+    "organizer": "示範資料，非實際主辦單位",
+    "area": "線上",
+    "topic": "共學交流",
+    "dateLabel": "日期待主辦單位更新",
+    "description": "活動卡片支援連結欄位。填入可信任的主辦單位網址後，畫面即可提供外部報名入口。",
+    "url": null,
+    "demo": true
+  }
+]
